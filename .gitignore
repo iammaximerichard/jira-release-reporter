@@ -1,0 +1,5 @@
+venv/
+*.xlsx
+*.png
+rapport.html
+__pycache__/
